@@ -10,7 +10,7 @@
 
 - [Getting Started](https://github.com/Horizon-NTH/ShapeDrawer/wiki/Getting-started): This guide is perfect for users wanting to know how to use the application.
 
-- [Documentation](https://github.com/Horizon-NTH/ShapeDrawer/wiki/Documentaiton): This guide is for users wanting to see what they can do with the source code.
+- [Documentation](https://github.com/Horizon-NTH/ShapeDrawer/wiki/Documentation): This guide is for users wanting to see what they can do with the source code.
 
 # Dependencies
 
