@@ -6,11 +6,11 @@
 
 # Documentation
 
-- If you haven't already installed the library, please refer to the [installation guide](https://github.com/Horizon-NTH/HorizonGUI#readme) in the main repository.
+- If you haven't already installed the library, please refer to the [installation guide](https://github.com/Horizon-NTH/ShapeDrawer#readme) in the main repository.
 
-- [Getting Started](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started): This guide is perfect for users wanting to know how to use the application.
+- [Getting Started](https://github.com/Horizon-NTH/ShapeDrawer/wiki/Getting-started): This guide is perfect for users wanting to know how to use the application.
 
-- [Documentation](https://github.com/Horizon-NTH/HorizonGUI/wiki/Getting-started): This guide is for users wanting to see what they can do with the source code.
+- [Documentation](https://github.com/Horizon-NTH/ShapeDrawer/wiki/Documentaiton): This guide is for users wanting to see what they can do with the source code.
 
 # Dependencies
 
