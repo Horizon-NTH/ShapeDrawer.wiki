@@ -2,11 +2,11 @@
 
 # Introduction
 
-**ShapeDrawer** is a primitive shapes rendering application.
+**ShapeDrawer** is a primitive shape-rendering application.
 
 # Documentation
 
-- If you haven't already installed the library, please refer to the [installation guide](https://github.com/Horizon-NTH/ShapeDrawer#readme) in the main repository.
+- If you haven't already installed the application, please refer to the [installation guide](https://github.com/Horizon-NTH/ShapeDrawer#readme) in the main repository.
 
 - [Getting Started](https://github.com/Horizon-NTH/ShapeDrawer/wiki/Getting-started): This guide is perfect for users wanting to know how to use the application.
 
